@@ -1,0 +1,6 @@
+node_modules
+.next
+dist
+prisma/dev.db
+prisma/sqlite.db
+.env
