@@ -1,0 +1,17 @@
+datasource db {
+  provider = "sqlite"
+  url      = "file:./sqlite.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Token {
+  id         String   @id @default(cuid())
+  userId     String
+  scopes     String
+  createdAt  DateTime @default(now())
+  expiresAt  DateTime
+  token      String   @unique
+}
